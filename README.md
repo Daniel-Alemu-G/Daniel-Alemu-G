@@ -11,6 +11,7 @@
                                  /:/  /       \:\__\        \:\__\    \:\__\    \::/  /   
                                  \/__/         \/__/         \/__/     \/__/     \/__/       
 ```
+I'm Daniel
 ## About Me 👋
 
 + I'm a software developer from Ethiopia.
