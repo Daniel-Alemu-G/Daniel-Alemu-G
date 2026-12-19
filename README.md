@@ -26,7 +26,8 @@ danielalemu011@gmail.com
   <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="50" height="50"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" title="React" alt="React" width="50" height="50"/>&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt="Tailwind CSS" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original-wordmark.svg" title="NextJS" alt="NextJS" width="50" height="50"/>&nbsp;
+  <img src="https://github.com/user-attachments/assets/91b91166-087d-4789-a286-88c198ff5989" title="NextJS" alt="NextJS" width="50" height="50"/>&nbsp;
+
 </div>
 
 ## Tools
