@@ -7,7 +7,7 @@ danielalemu011@gmail.com
 
 ## Recent works
 - ET Soil and Crop viability Info System: [cvs.danielalemu.dev](https://cvs.danielalemu.dev)
-- HiSelam, An NFC business-card platform (frontend): [Hiselam.me](https://hiselam.me)
+- HiSelam, An NFC business-card platform: [Hiselam.me](https://hiselam.me)
 ## Contact me
 - Email: danielalemu011@gmail.com
 - Linkedin: [Linkedin profile](https://www.linkedin.com/in/daniel-alemu-g/)
